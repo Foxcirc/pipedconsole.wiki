@@ -1,9 +1,5 @@
-Create multiple consoles for a **windows** application.
- 
-This crate makes use of windows Named Pipes to enable a process
-to controll multiple consoles.
- 
-# Quick Overview
+
+# Overview
  
 Normaly a program running on windows can only use one console.
 > A process can be associated with only one console, so the AllocConsole 
