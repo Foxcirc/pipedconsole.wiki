@@ -16,9 +16,9 @@ wich is controlled using named pipes.
  
 # Examples
  
-You can use the [`Console`] class to create a new console, after that
+You can use the `Console` class to create a new console, after that
 you can write to it or read a line.
-It is planned, that [`Console`] will also implement the `Read` and `Write` traits.
+It is planned, that `Console` will also implement the `Read` and `Write` traits.
  
 ```rust
 use pipedconsole::Console;
@@ -57,7 +57,7 @@ improvement` template.
  
 # Additional Information
  
-Creating a new [`Console`] **will create a new seperate process**. That means you will
+Creating a new `Console` **will create a new seperate process**. That means you will
 see a "console_worker" process in your task manager. That process is just the console
 listening for commands to execute.
  
